@@ -1,6 +1,6 @@
 // src/server.js
 import dotenv from "dotenv";
-import authRoutes from "./routes/authRoutes.js"
+import authRoutes from "./routes/authRoutes.js";
 dotenv.config(); // must be first
 import cors from "cors";
 import express from "express";
